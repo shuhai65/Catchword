@@ -1,0 +1,30 @@
+node_modules/
+out/
+release/
+release-next/
+*.log
+.DS_Store
+Thumbs.db
+.workbuddy-ai/
+github-code/
+
+test-results/
+playwright-report/
+
+# 设计文档仅本地保留，不纳入 git
+docs/
+
+# 本地密钥 / 环境配置（不要提交）
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+config.json
+
+# 测试残留目录
+cancel-dir/
+custom-dir/
+resume-dir/
+remove-dir/

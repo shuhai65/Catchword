@@ -1,0 +1,10 @@
+{
+  "name": "catchword-asr-sidecar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Catchword local Whisper sidecar protocol",
+  "main": "main.js",
+  "dependencies": {
+    "sherpa-onnx-node": "2.0.4"
+  }
+}
